@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mallitalytics · Gilberto Rojas</title>
+<meta name="description" content="A box score tells you who won and leaves out most of what the game said: why a pitcher was untouchable for five innings, which pitch he leaned on, what changed in the sixth.">
+<meta name="draft-status" content="approved">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mallitalytics · Gilberto Rojas">
+<meta property="og:description" content="A box score tells you who won and leaves out most of what the game said: why a pitcher was untouchable for five innings, which pitch he leaned on, what changed in the sixth.">
+<meta property="og:url" content="https://gilerojas.github.io/work/mallitalytics.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css?v=61">
+<script src="../site.js?v=61" defer></script>
+</head>
+<body class="story-page story-mallitalytics">
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../index.html" aria-label="Gilberto Rojas, home"><img class="brand-photo" src="../assets/gilberto-rojas.webp" alt="" width="32" height="32"><span>Gilberto Rojas</span></a>
+  <nav aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#career">Career</a><a href="../index.html#communication">Communication</a><a class="nav-cta" href="../index.html#contact">Contact</a></nav>
+</header>
+<main id="main" class="wrap">
+  <header class="story-hero">
+    <div class="story-head">
+      <a class="crumb" href="../index.html#work">&larr; All work</a>
+      <div class="story-id">
+        <img class="story-logo" src="../assets/logos/mallitalytics.png" alt="Mallitalytics logo" width="88" height="88">
+        <div>
+          <p class="story-kicker"><b>Project 02</b> · Baseball analytics</p>
+          <h1>Mallitalytics</h1>
+        </div>
+      </div>
+      <div class="story-intro"><p>A box score tells you who won and leaves out most of what the game said: why a pitcher was untouchable for five innings, which pitch he leaned on, what changed in the sixth.</p><p>I publish the forecasts together with <a href="https://mallitalytics.com/analysis/how-a-starter-becomes-three-numbers">the method I use to test them</a>: an ace grade starts at 59 on my 100-point scale, and I flag a pitcher when his estimated chance of reaching it is 25% or more.</p></div>
+      
+    </div>
+    <figure class="hero-visual"><img src="../assets/mallitalytics-projections.webp" alt="The Mallitalytics daily starter board, showing each starter's expected score, ace chance and bust chance before first pitch." width="1440" height="820"><figcaption>The daily starter board on mallitalytics.com</figcaption></figure>
+  </header>
+  <div class="facts"><div><strong>My role</strong><p>Founder. I do the data, the models, the writing and the site, and I run it</p></div><details class="details"><summary>Dates, status and tools</summary><dl><div><dt>When</dt><dd>Brand launched April 2025. Publishing baseball nonstop since October 2025</dd></div><div><dt>Status</dt><dd>Live at mallitalytics.com, covering MLB and the Dominican league in English and Spanish</dd></div><div><dt>Tools</dt><dd>Python, Statcast and MLB game feeds, Next.js, scheduled jobs on a server</dd></div></dl></details></div>
+  <div class="story-body">
+    <nav class="toc" aria-label="Contents"><p>Contents</p><ol><li><a href="#how-it-started">How it started</a></li><li><a href="#how-it-grew">How it grew</a></li><li><a href="#where-it-stands">Where it stands</a></li><li><a href="#where-it-goes-next">Where it goes next</a></li></ol></nav>
+    <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#how-it-started">How it started</a></li><li><a href="#how-it-grew">How it grew</a></li><li><a href="#where-it-stands">Where it stands</a></li><li><a href="#where-it-goes-next">Where it goes next</a></li></ol></details>
+    <article class="prose"><section id="how-it-started"><h2>How it started</h2><p>Long before Mallitalytics had a name, I was the one in my fantasy league who ran the numbers. I'd put together a statistical analysis of our league and share it with my friends, and the habit of looking under the result stayed with me long after each season ended.</p><p>In April 2025 I gave that habit a name and launched the brand, with a first post that was actually about the NBA. I didn't publish much for a couple of months after that, until October 2025, when I started covering the Dominican Winter League (LIDOM) consistently, and I've been publishing baseball nonstop since.</p></section><section id="how-it-grew"><h2>How it grew</h2><p>Publishing every day needs data that's ready every morning, so in February 2026 I built the MLB pipeline: Python jobs that pull game feeds and pitch tracking each night and turn them into datasets I can reuse. An internal hub followed in April, where posts get drafted and reviewed before they go out, and in July the public site went live at mallitalytics.com. Today it has more than 1,000 player season pages, team pages, a daily briefing and starter projections.</p><p>With the data flowing every night, I wanted to say more than a box score does, and that meant measuring some things myself, starting with the most basic question in a pitcher's day: how good was that start? Baseball already has an answer called Game Score, a single number Bill James created decades ago that gives a pitcher credit for innings and strikeouts and takes it away for hits, walks and runs. I built my own version, MalliScore, a grade from 0 to 100 that a fan can read at a glance the way they'd read a test score.</p><figure class="shot"><img src="../assets/mallitalytics-two-starts.webp" alt="Table comparing Shota Imanaga&#x27;s and Michael Wacha&#x27;s starts: the same 7 IP, 4 H, 1 BB, 0 ER, 7 K line and a Game Score of 79, but MalliScores of 72.2 and 59.5" loading="lazy" width="1200" height="675"><figcaption>Game Score gives both starts a 79. MalliScore reads how each line was built, starting with how often hitters swung and missed.</figcaption></figure><p>Before I trusted it, I <a href="https://mallitalytics.com/analysis/malliscore-pitcher-profile">tested it on 13,028 MLB starts</a>, because baseball is full of patterns that look real in a small sample and disappear in a large one. The test asked a simple question: if you split each pitcher's starts in two, do his grades in one half predict the other? A grade that measures real skill should, and MalliScore did it better than the current version of Game Score, so I published it with its limits written next to it.</p><figure class="shot"><img src="../assets/mallitalytics-game-score.webp" alt="Scatter of 13,028 starts ranked within their season by MalliScore and by Game Score" loading="lazy" width="1200" height="675"><figcaption>Each dot is one start, ranked within its season by both grades. Most sit near the diagonal, where the two agree; the shaded corners are the starts they read differently.</figcaption></figure><p>A grade tells you how a start went, but fans, and especially fantasy players, want to know before the game, so the next step was forecasting. Most projections give one expected number, and two pitchers can share that number while one is steady and the other is either brilliant or terrible. I wanted that risk visible before first pitch, so each starter gets three numbers: the chance of an ace start (a MalliScore of 59 or more), the chance of a bust (below 30), and the grade I expect. Behind them, a set of models projects the pieces of a start, such as outs, strikeouts, walks and runs, from about 120 facts about the pitcher, the opponent, the ballpark and how he's been trending.</p><p>To check the forecasts honestly, I <a href="https://mallitalytics.com/analysis/how-a-starter-becomes-three-numbers">replayed 3,515 starts</a> from the 2026 season, through August 13, in the order they were played, so every forecast only knew the games before it. When the model gave a pitcher a 25% or better chance of an ace start, he delivered one 30.8% of the time, twice the 15.4% rate across all starts. The article also says plainly that about seven in ten of those flagged pitchers did not deliver, because a fan reading a forecast should know how often it misses.</p><figure class="module rates" data-check>
+  <figcaption class="sr">Check the forecasts against what happened</figcaption>
+  <div class="check-tabs" role="group" aria-label="Forecast to check">
+    <button type="button" aria-pressed="true">Ace forecasts</button><button type="button" aria-pressed="false">Bust forecasts</button>
+  </div>
+  <div class="check-panel">
+    <p class="rates-lead"><b>2&times;</b> the ace rate in flagged starts</p>
+    <p class="rates-def">How often starters reached an ace grade, a MalliScore of 59 or more.</p>
+    <div class="rate-chart"><div><span>Ace chance of 25% or more</span><strong>30.8%</strong><i style="--value:30.8" aria-hidden="true"></i></div><div><span>All starts</span><strong>15.4%</strong><i style="--value:15.4" aria-hidden="true"></i></div><span class="rate-axis" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></span></div>
+  </div>
+  <div class="check-panel" hidden>
+    <p class="rates-lead"><b>3&times;</b> the bust rate from the low-risk group to the high-risk group</p>
+    <p class="rates-def">How often starts ended as a bust, a MalliScore below 30.</p>
+    <div class="rate-chart"><div><span>Bust chance of 12% or less</span><strong>9.9%</strong><i style="--value:9.9" aria-hidden="true"></i></div><div><span>All starts</span><strong>18.3%</strong><i style="--value:18.3" aria-hidden="true"></i></div><div><span>Bust chance of 25% or more</span><strong>30.1%</strong><i style="--value:30.1" aria-hidden="true"></i></div><span class="rate-axis" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></span></div>
+  </div>
+  <small>Historical replay of 3,515 MLB starts through Aug 13, 2026. Each forecast used only the games before it.</small>
+</figure><p>I check the ideas I'd like to be true the same way, and sometimes the answer is no. I wanted to know whether "setting up" a hitter is real, the old belief that one pitch prepares the next, and the answer was mostly no. One piece held up, the lift in swings and misses after certain sequences, which repeated from one sample to the next (r = 0.822), and I wrote it up the way it came out, the no together with the one yes.</p></section><section id="where-it-stands"><h2>Where it stands</h2><p>Mallitalytics runs on a few lines I wrote for myself. The public one is "The game has more to say." The one I keep closest is that baseball becomes more beautiful when you look closer, and when I explain the method, I call it the signal behind the score.</p><p>Every piece goes through the same three questions: what should a fan notice that they may have missed, what evidence makes it matter, and what should they watch next to confirm it.</p></section><section id="where-it-goes-next"><h2>Where it goes next</h2><p>In 2027 I'll publish projections before games and score them in public against outside benchmarks, so a full season of forecasts becomes a track record anyone can check.</p></section></article>
+    <div class="spacer"></div>
+  </div>
+  <a class="next-card story-zentro" href="zentro.html">
+    <img src="../assets/logos/zentro.png" alt="" width="64" height="64">
+    <span><small>Next project</small><strong>Zentro</strong></span>
+    <span class="go" aria-hidden="true">&rarr;</span>
+  </a>
+</main>
+<footer class="foot wrap"><span>&copy; 2026 Gilberto Rojas Badia</span><a href="../index.html">Back to the start &uarr;</a></footer>
+</body>
+</html>

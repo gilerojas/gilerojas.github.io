@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sophIA · Gilberto Rojas</title>
+<meta name="description" content="Every day a company tells you exactly what happened. It just says it in chats, photos, PDFs, accounting systems and a time clock.">
+<meta name="draft-status" content="approved">
+<meta property="og:type" content="article">
+<meta property="og:title" content="sophIA · Gilberto Rojas">
+<meta property="og:description" content="Every day a company tells you exactly what happened. It just says it in chats, photos, PDFs, accounting systems and a time clock.">
+<meta property="og:url" content="https://gilerojas.github.io/work/sophia.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css?v=61">
+<script src="../site.js?v=61" defer></script>
+</head>
+<body class="story-page story-sophia">
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../index.html" aria-label="Gilberto Rojas, home"><img class="brand-photo" src="../assets/gilberto-rojas.webp" alt="" width="32" height="32"><span>Gilberto Rojas</span></a>
+  <nav aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#career">Career</a><a href="../index.html#communication">Communication</a><a class="nav-cta" href="../index.html#contact">Contact</a></nav>
+</header>
+<main id="main" class="wrap">
+  <header class="story-hero">
+    <div class="story-head">
+      <a class="crumb" href="../index.html#work">&larr; All work</a>
+      <div class="story-id">
+        <img class="story-logo" src="../assets/logos/sophia.png" alt="sophIA logo" width="88" height="88">
+        <div>
+          <p class="story-kicker"><b>Project 01</b> · Business systems</p>
+          <h1>sophIA</h1>
+        </div>
+      </div>
+      <div class="story-intro"><p>Every day a company tells you exactly what happened. It just says it in chats, photos, PDFs, accounting systems and a time clock.</p><p>Nobody reads all of it. So I built something that does.</p></div>
+      
+    </div>
+    <figure class="hero-visual"><div class="flow">
+  <ul aria-label="Where the data comes from">
+    <li>Chat messages<small>orders, payments, requests</small></li>
+    <li>Photos and PDFs<small>receipts, purchase orders</small></li>
+    <li>Accounting systems<small>sales and bills</small></li>
+    <li>The time clock<small>attendance</small></li>
+  </ul>
+  <div class="flow-core"><img src="../assets/logos/sophia.png" alt="" width="44" height="44"><b>sophIA</b><span>reads it where it already lives, without changing it</span></div>
+  <ul aria-label="What comes out">
+    <li>Every day<small>what changed against a normal day</small></li>
+    <li>Every week and month<small>the pieces put together</small></li>
+    <li>Sensitive steps<small>wait for a person to approve them</small></li>
+  </ul>
+</div></figure>
+  </header>
+  <div class="facts"><div><strong>My role</strong><p>I designed the workflows and direct the project. AI coding tools generated the implementation.</p></div><details class="details"><summary>Dates, status and tools</summary><dl><div><dt>When</dt><dd>First commit May 2026. Running every day since</dd></div><div><dt>Status</dt><dd>In use in daily operations. Some areas still testing</dd></div><div><dt>Tools</dt><dd>Next.js, PostgreSQL, Python, AI models, chat integrations</dd></div></dl></details></div>
+  <div class="story-body">
+    <nav class="toc" aria-label="Contents"><p>Contents</p><ol><li><a href="#how-it-started">How it started</a></li><li><a href="#how-it-grew">How it grew</a></li><li><a href="#where-it-stands">Where it stands</a></li><li><a href="#where-it-goes-next">Where it goes next</a></li></ol></nav>
+    <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#how-it-started">How it started</a></li><li><a href="#how-it-grew">How it grew</a></li><li><a href="#where-it-stands">Where it stands</a></li><li><a href="#where-it-goes-next">Where it goes next</a></li></ol></details>
+    <article class="prose"><section id="how-it-started"><h2>How it started</h2><p>I'm an owner and the COO of two companies, and disorganization bothers me more than almost anything. I also have little patience for repetition: if I do something twice the same way, I want a machine doing it the third time.</p><p>The data was everywhere. Sales sat in accounting systems that didn't talk to each other. Payments got posted in an internal chat group, and that's where they stayed. Knowing how the week went took a person, a spreadsheet and some guessing.</p><p>My first idea for sophIA was an assistant my coworkers could ask about any product, so they could answer a client on the spot. That version isn't in use today, and it may come back, but building it is what kept me looking at that chat group, where payments landed every day and nobody followed them. I realized I could keep that record: which bills get paid, on what days, and what that says about the business.</p><p>So sophIA moved to payments, which is how I tend to work: I try something, see what breaks, and follow whatever turns out useful.</p></section><div class="module"><figure class="order" data-demo>
+        <figcaption>Fictional orders · a scripted walk-through</figcaption>
+        <div class="stage">
+          <div class="msg"><header><span>Chat message · Studio Norte</span><span>9:14</span></header><p>“Please send 12 sketchbooks and 6 boxes of pencils to the studio by Friday.”</p></div>
+          <div class="slip">
+            <strong>Order for review</strong><span>Due Friday</span>
+            <span>Sketchbooks</span><b>12</b>
+            <span>Pencils</span><b>6 boxes</b>
+          </div>
+        </div>
+      </figure></div><section id="how-it-grew"><h2>How it grew</h2><p>When a customer sends a purchase order, sophIA reads the document and fills in the order details for our team to review, so nothing reaches the live system until a person approves it. The example above uses fictional stationery supplies to illustrate that step.</p><p>From payments, sophIA grew one area at a time, and each time it read the data where it already lived: chat messages, receipt photos, PDFs, accounting systems, the time clock. People kept working the way they always had, and the information still arrived. That choice cost me more sources to keep in sync, and I'd make it again.</p><p>sophIA reads live data without ever changing it, and a person approves the sensitive steps.</p><p>At first sophIA sent me everything: daily, weekly and monthly reports, all of them complete, and I was the one who had to digest them. Over time I learned to pull the signal out of the noise, cutting what I didn't need and sharpening what I wanted to watch, so each report now says what changed against a normal day, sorted by what's at stake, with the detail in an attachment. sophIA still collects everything, though, because the habit of gathering data pays off later, even when today's report doesn't use it.</p></section><section id="where-it-stands"><h2>Where it stands</h2><p>Today sophIA sits on top of the four pillars every business stands on: finance, operations, commercial and administration. One flat tire drags the other three, so each pillar has its own mission and a few beliefs about how sophIA should think there.</p><div class="pillars"><div class="pillar"><h3>Finance</h3><p><span class="mission">Turns every movement of money into numbers the business can trust and understand.</span>Cash is what's real, so sophIA follows each sale until the money lands, and a number you can't trust is worse than no number at all.</p></div><div class="pillar"><h3>Operations</h3><p><span class="mission">Brings materials, people and time together to deliver what the customer paid for, made well and on the day we promised.</span>Every order is a promise, and a process you can't see is a process you can't improve, so sophIA works to make the whole flow visible.</p></div><div class="pillar"><h3>Commercial</h3><p><span class="mission">Turns attention into customers, and every sale into the next one.</span>A customer's rhythm says more than any single sale, so sophIA watches for the moment a customer changes pattern, early enough to act.</p></div><div class="pillar"><h3>Administration</h3><p><span class="mission">Turns separate teams into one company by keeping track of what holds them together, from attendance to documents.</span>Good administration goes unnoticed, and people only see it the day it fails.</p></div></div><p>Every day sophIA explains what changed in each pillar, and every week and month it puts the pieces together. Some of it runs in daily operations and some is still being tested. Numbers come next, from a demo with a fictional company, because the real ones belong to the company.</p></section><section id="where-it-goes-next"><h2>Where it goes next</h2><p>I want to see how this way of working translates to a different company. My next step is a demo where people can try sophIA with fictional records.</p></section></article>
+    <div class="spacer"></div>
+  </div>
+  <a class="next-card story-mallitalytics" href="mallitalytics.html">
+    <img src="../assets/logos/mallitalytics.png" alt="" width="64" height="64">
+    <span><small>Next project</small><strong>Mallitalytics</strong></span>
+    <span class="go" aria-hidden="true">&rarr;</span>
+  </a>
+</main>
+<footer class="foot wrap"><span>&copy; 2026 Gilberto Rojas Badia</span><a href="../index.html">Back to the start &uarr;</a></footer>
+</body>
+</html>
